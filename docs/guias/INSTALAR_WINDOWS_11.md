@@ -1,3 +1,5 @@
+> Nota: documento de una versión anterior. El estado actual del proyecto está en el README principal.
+
 # Nativa 6.2.1 — instalación y prueba en Windows 11
 
 > Para el uso diario y las ventanas de PowerShell, consulta primero `GUIA_EJECUCION_WINDOWS_6_2_1.md`.
