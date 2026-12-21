@@ -1,3 +1,5 @@
+> Nota: documento de una versión anterior. El estado actual del proyecto está en el README principal.
+
 # Guía corta de ejecución — Windows 11 — Nativa 6.2.1
 
 Esta guía evita trabajar con más ventanas de PowerShell de las necesarias.
@@ -20,7 +22,7 @@ Solo si `api/tags` no responde y Ollama no está abierto, inicia la aplicación 
 ### Ventana 1 — API central
 
 ```powershell
-cd "C:\Users\suzzn\OneDrive\Escritorio\Nativa - API"
+cd "C:\ruta\a\nativa"
 .\.venv\Scripts\python.exe -m uvicorn central.main:app --host 127.0.0.1 --port 8010
 ```
 
@@ -33,7 +35,7 @@ Uvicorn running on http://127.0.0.1:8010
 ### Ventana 2 — tienda Nativa
 
 ```powershell
-cd "C:\Users\suzzn\OneDrive\Escritorio\Nativa - API"
+cd "C:\ruta\a\nativa"
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
@@ -42,7 +44,7 @@ Déjala abierta.
 ### Ventana 3 — pruebas
 
 ```powershell
-cd "C:\Users\suzzn\OneDrive\Escritorio\Nativa - API"
+cd "C:\ruta\a\nativa"
 .\.venv\Scripts\python.exe scripts\test_live_llama.py --output evidencias_windows\windows_despues_ajuste.json
 ```
 
