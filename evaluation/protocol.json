@@ -1,0 +1,96 @@
+{
+  "protocol_version": "0.1-draft",
+  "status": "planned_not_executed",
+  "source_document": "Anteproyecto(1).docx",
+  "source_sections": [
+    "1.3",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.10",
+    "3.11",
+    "3.12",
+    "4.2",
+    "4.10",
+    "4.11"
+  ],
+  "purpose": "evaluation_characterization_integration_validation",
+  "models": [
+    "gpt",
+    "flan-t5",
+    "llama"
+  ],
+  "excluded_technical_pilots": [
+    "local"
+  ],
+  "exclusive_task_assignments": {},
+  "model_roles_preassigned": false,
+  "routing_policy": "explicit_model_request_no_fallback",
+  "common_task": "describe",
+  "equivalent_information_required": true,
+  "input_modality": "normalized_text",
+  "dataset": {
+    "name": "Amazon Berkeley Objects",
+    "planned_sample_size": 200,
+    "planned_categories": 4,
+    "planned_records_per_category": 50,
+    "selected_categories": [],
+    "selected_product_ids": [],
+    "sampling_seed": null,
+    "frozen": false
+  },
+  "reference": {
+    "type": "human_cross_reviewed",
+    "prepared": false
+  },
+  "baseline": {
+    "type": "deterministic_rules_without_AI",
+    "implemented": false
+  },
+  "prompt": {
+    "text": null,
+    "version": null,
+    "frozen": false
+  },
+  "indicators": [
+    "BLEU",
+    "ROUGE-1",
+    "ROUGE-L",
+    "BERTScore",
+    "clarity",
+    "coherence",
+    "linguistic_correctness",
+    "factual_coverage",
+    "factual_precision",
+    "unsupported_information",
+    "latency",
+    "success_rate",
+    "error_rate"
+  ],
+  "local_only_measurements": [
+    "CPU",
+    "RAM"
+  ],
+  "remote_observables": [
+    "latency",
+    "tokens",
+    "estimated_cost",
+    "errors"
+  ],
+  "remote_CPU_RAM": "not_observable",
+  "human_review": {
+    "anonymized": true,
+    "randomized_order": true,
+    "rubric_scale": [
+      1,
+      5
+    ]
+  },
+  "global_ranking": false,
+  "winner_selection": false,
+  "weighted_overall_score": null,
+  "technical_validation_separate_from_text_quality": true
+}

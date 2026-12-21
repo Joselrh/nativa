@@ -1,0 +1,16 @@
+Nativa Accesibilidad — validación estática de extensión Chrome 0.3
+
+- Manifest V3: OK
+- minimum_chrome_version: 114
+- Side Panel declarado: OK
+- activeTab + scripting: OK
+- Acceso global <all_urls> como host_permissions obligatorio: NO
+- optional_host_permissions http/https: OK
+- Service worker ES module: sintaxis OK
+- Content collector/content script: sintaxis OK
+- Side Panel JS: sintaxis OK
+- Options JS: sintaxis OK
+- Cliente API Central: sintaxis OK
+- Pruebas Python del proyecto: 38/38 aprobadas
+
+Pendiente: carga manual de la carpeta extension/ en Google Chrome y prueba de interacción real con una pestaña y con la API Central en Windows 11.

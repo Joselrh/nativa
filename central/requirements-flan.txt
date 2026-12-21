@@ -1,0 +1,8 @@
+# Dependencias OPCIONALES para ejecutar FLAN-T5-large en local (CPU).
+# Instalar solo si se va a usar el modelo flan-t5:
+#   python -m pip install -r central/requirements-flan.txt
+# En CPU puedes usar la rueda ligera de PyTorch:
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40
+sentencepiece>=0.2

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nativa Accesibilidad</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+<main>
+  <header class="brand-row">
+    <div>
+      <p class="eyebrow">PROTOTIPO ACADÉMICO</p>
+      <h1>Nativa Accesibilidad</h1>
+      <p class="intro">Asistencia sobre la página actual mediante análisis local y la API Central.</p>
+    </div>
+    <button id="optionsBtn" class="icon" type="button" aria-label="Abrir configuración">⚙</button>
+  </header>
+
+  <section class="connection" aria-labelledby="connectionTitle">
+    <div class="section-head">
+      <h2 id="connectionTitle">API Central</h2>
+      <span id="apiBadge" class="badge neutral">Sin verificar</span>
+    </div>
+    <p id="apiSummary" class="muted">Comprueba la conexión para consultar capacidades reales.</p>
+    <div class="row">
+      <button id="checkApi" type="button">Comprobar API</button>
+      <label class="model-label" for="modelSelect">Modelo
+        <select id="modelSelect" aria-label="Modelo de inteligencia artificial">
+          <option value="llama">Llama</option>
+          <option value="gpt">GPT</option>
+          <option value="flan-t5">FLAN-T5</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section aria-labelledby="pageTitle">
+    <div class="section-head">
+      <h2 id="pageTitle">Página actual</h2>
+      <button id="analyzeBtn" class="secondary compact" type="button">Analizar</button>
+    </div>
+    <p id="currentPage" class="muted">Activa la extensión sobre una página web normal.</p>
+    <div id="metrics" class="metrics" hidden></div>
+    <div id="issues" class="issues" hidden></div>
+  </section>
+
+  <section aria-labelledby="functionsTitle">
+    <h2 id="functionsTitle">Funciones de la solución</h2>
+    <div class="function-grid">
+      <button class="function" data-task="describe" type="button"><span>F1</span><strong>Describe</strong><small>Descripción accesible</small></button>
+      <button class="function" data-task="labels" type="button"><span>F2</span><strong>Labels</strong><small>Etiquetas y nombres</small></button>
+      <button class="function" data-task="navigation" type="button"><span>F3</span><strong>Navigation</strong><small>Estructura y recorrido</small></button>
+      <button class="function" data-task="forms" type="button"><span>F4</span><strong>Forms</strong><small>Campos y formularios</small></button>
+      <button class="function" data-task="explain" type="button"><span>F5</span><strong>Explain</strong><small>Explicación sencilla</small></button>
+      <button class="function" data-task="summarize" type="button"><span>F6</span><strong>Summarize</strong><small>Resumen de contenido</small></button>
+    </div>
+    <p class="note">F2–F4 ya tienen análisis local. La generación por IA depende de lo que cada adaptador declare realmente como implementado.</p>
+  </section>
+
+  <section id="navigationSection" aria-labelledby="navTitle" hidden>
+    <div class="section-head"><h2 id="navTitle">Navegación rápida</h2><button id="refreshNav" class="secondary compact" type="button">Actualizar</button></div>
+    <div id="navigationList"></div>
+  </section>
+
+  <section aria-labelledby="resultTitle">
+    <div class="section-head"><h2 id="resultTitle">Resultado</h2><button id="clearResult" class="secondary compact" type="button">Limpiar</button></div>
+    <div id="status" role="status" aria-live="polite" class="status">Listo.</div>
+    <pre id="result" tabindex="0">Selecciona una función para comenzar.</pre>
+  </section>
+  <section id="adaptSection" aria-labelledby="adaptTitle" hidden>
+    <h2 id="adaptTitle">Adaptación local (reversible)</h2>
+    <p class="muted">Aplica el texto generado como texto alternativo (alt) de una imagen de esta página. El cambio es temporal, solo se ve en tu navegador y se puede revertir.</p>
+    <label class="model-label" for="adaptImage">Imagen de destino
+      <select id="adaptImage" aria-describedby="adaptPreview"></select>
+    </label>
+    <p id="adaptPreview" class="note"></p>
+    <div class="row">
+      <button id="applyAlt" type="button">Aplicar como texto alternativo</button>
+      <button id="revertAlt" class="secondary" type="button" disabled>Revertir cambios</button>
+    </div>
+    <div id="adaptStatus" role="status" aria-live="polite" class="status"></div>
+  </section>
+
+</main>
+<script type="module" src="sidepanel.js"></script>
+</body>
+</html>

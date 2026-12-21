@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Configuración | Nativa Accesibilidad</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">NATIVA ACCESIBILIDAD · CHROME</p>
+  <h1>Configuración de la extensión</h1>
+  <p>La extensión se conecta únicamente a la API Central. Las credenciales de proveedores de IA nunca deben guardarse aquí.</p>
+
+  <form id="form">
+    <label>URL de la API Central
+      <input id="apiUrl" type="url" required placeholder="http://127.0.0.1:8010">
+    </label>
+    <p class="hint">Al guardar, Chrome solicitará permiso únicamente para el origen de esta API.</p>
+
+    <label>Bearer token de la API Central
+      <input id="apiToken" type="password" autocomplete="off" placeholder="CENTRAL_API_KEY">
+    </label>
+    <p class="hint">Se guarda localmente en el perfil de Chrome para este prototipo. No introduzcas claves de GPT u otros proveedores.</p>
+
+    <label>Modelo preferido
+      <select id="preferredModel">
+        <option value="llama">Llama</option>
+        <option value="gpt">GPT</option>
+        <option value="flan-t5">FLAN-T5</option>
+      </select>
+    </label>
+
+    <label>Tiempo máximo de espera
+      <select id="timeoutMs">
+        <option value="15000">15 segundos</option>
+        <option value="30000">30 segundos</option>
+        <option value="60000">60 segundos</option>
+        <option value="120000">120 segundos</option>
+        <option value="180000">180 segundos</option>
+      </select>
+    </label>
+
+    <button type="submit">Guardar y conceder permiso</button>
+  </form>
+  <div id="status" role="status" aria-live="polite">Cargando…</div>
+</main>
+<script type="module" src="options.js"></script>
+</body>
+</html>

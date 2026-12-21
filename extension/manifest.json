@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Nativa Accesibilidad",
+  "short_name": "Nativa A11y",
+  "version": "0.4.0",
+  "minimum_chrome_version": "114",
+  "description": "Prototipo académico para analizar páginas web y consumir la API Central de asistencia accesible de Nativa.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "sidePanel"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Abrir Nativa Accesibilidad"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "options_page": "options/options.html"
+}
