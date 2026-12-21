@@ -114,7 +114,7 @@ También hay scripts de arranque para otros entornos (`run_windows.bat`, `run_li
 1. Abre `chrome://extensions` y activa el **Modo desarrollador**.
 2. Pulsa **Cargar descomprimida** y elige la carpeta `extension`.
 3. Con la API central en marcha, abre el panel lateral de la extensión y configura la URL de la API central en su página de configuración.
-4. Para probarla sin tocar sitios reales, sirve el repositorio con un servidor estático (por ejemplo, `python -m http.server 8090` desde la raíz) y abre <http://127.0.0.1:8090/demo_externa/>.
+4. Para probarla sin tocar sitios reales, sirve el repositorio con un servidor estático (por ejemplo, `python -m http.server 8090 --bind 127.0.0.1` desde la raíz) y abre <http://127.0.0.1:8090/demo_externa/>.
 
 Más detalles en [`docs/referencia/EXTENSION_CHROME_0_4.md`](docs/referencia/EXTENSION_CHROME_0_4.md).
 
